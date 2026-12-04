@@ -15,7 +15,7 @@ import { gameLocalData } from "./localData";
 import { closeGameReader, createSdkApi, reloadGameReader } from "./sdkApi";
 import { gameLoadedSdkCallback, gameLoadFailedSdkCallback, gameShouldForegroundCallback, gameOnForeground } from "./sdkApi/initGame";
 import { openUrl } from "./sdkApi/openUrl";
-import { shareText, shareUrl, shareFiles } from "./sdkApi/share";
+import { shareText, shareUrl, shareFiles, share } from "./sdkApi/share";
 import { vibrate } from "./sdkApi/vibrate";
 import { ScreenOrientation, Placeholder, PlaceholderType, GameLaunchConfig, CloseButtonBehavior, Platform } from "./gameLaunchConfig.h";
 import { fetchLocalFile, convertLocalFileUriToRemoteFileUri } from "./sdkApi/fetchLocalFile";
@@ -68,6 +68,7 @@ export {
     shareText,
     shareUrl,
     shareFiles,
+    share,
     vibrate,
     getDynamicResourceAsset,
     getDynamicResourceAssetExtByUri,
