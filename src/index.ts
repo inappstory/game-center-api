@@ -131,6 +131,7 @@ const GameCenterApi = {
     shareText,
     shareUrl,
     shareFiles,
+    share,
     vibrate,
     getDynamicResourceAsset,
     getDynamicResourceAssetExtByUri,
